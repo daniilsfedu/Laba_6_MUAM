@@ -1,0 +1,4 @@
+[console_scripts]
+radar_publisher = my_radar_pkg.radar_publisher:main
+radar_subscriber = my_radar_pkg.radar_subscriber:main
+

@@ -1,0 +1,41 @@
+[1.525s] Invoking command in '/home/daniil/ros2_ws/src/my_radar_pkg': PYTHONPATH=/home/daniil/ros2_ws/build/my_radar_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/daniil/ros2_ws/install/my_radar_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_radar_pkg build --build-base /home/daniil/ros2_ws/build/my_radar_pkg/build install --record /home/daniil/ros2_ws/build/my_radar_pkg/install.log --single-version-externally-managed install_data
+[1.760s] running egg_info
+[1.761s] creating ../../build/my_radar_pkg/my_radar_pkg.egg-info
+[1.761s] writing ../../build/my_radar_pkg/my_radar_pkg.egg-info/PKG-INFO
+[1.761s] writing dependency_links to ../../build/my_radar_pkg/my_radar_pkg.egg-info/dependency_links.txt
+[1.761s] writing entry points to ../../build/my_radar_pkg/my_radar_pkg.egg-info/entry_points.txt
+[1.761s] writing requirements to ../../build/my_radar_pkg/my_radar_pkg.egg-info/requires.txt
+[1.761s] writing top-level names to ../../build/my_radar_pkg/my_radar_pkg.egg-info/top_level.txt
+[1.779s] writing manifest file '../../build/my_radar_pkg/my_radar_pkg.egg-info/SOURCES.txt'
+[1.781s] reading manifest file '../../build/my_radar_pkg/my_radar_pkg.egg-info/SOURCES.txt'
+[1.781s] writing manifest file '../../build/my_radar_pkg/my_radar_pkg.egg-info/SOURCES.txt'
+[1.782s] running build
+[1.782s] running build_py
+[1.782s] creating /home/daniil/ros2_ws/build/my_radar_pkg/build
+[1.782s] creating /home/daniil/ros2_ws/build/my_radar_pkg/build/lib
+[1.782s] creating /home/daniil/ros2_ws/build/my_radar_pkg/build/lib/my_radar_pkg
+[1.782s] copying my_radar_pkg/ radar_publisher.py -> /home/daniil/ros2_ws/build/my_radar_pkg/build/lib/my_radar_pkg
+[1.782s] copying my_radar_pkg/radar_subscriber.py -> /home/daniil/ros2_ws/build/my_radar_pkg/build/lib/my_radar_pkg
+[1.782s] copying my_radar_pkg/__init__.py -> /home/daniil/ros2_ws/build/my_radar_pkg/build/lib/my_radar_pkg
+[1.782s] running install
+[1.783s] running install_lib
+[1.783s] creating /home/daniil/ros2_ws/install/my_radar_pkg/lib/python3.10/site-packages/my_radar_pkg
+[1.783s] copying /home/daniil/ros2_ws/build/my_radar_pkg/build/lib/my_radar_pkg/ radar_publisher.py -> /home/daniil/ros2_ws/install/my_radar_pkg/lib/python3.10/site-packages/my_radar_pkg
+[1.783s] copying /home/daniil/ros2_ws/build/my_radar_pkg/build/lib/my_radar_pkg/radar_subscriber.py -> /home/daniil/ros2_ws/install/my_radar_pkg/lib/python3.10/site-packages/my_radar_pkg
+[1.783s] copying /home/daniil/ros2_ws/build/my_radar_pkg/build/lib/my_radar_pkg/__init__.py -> /home/daniil/ros2_ws/install/my_radar_pkg/lib/python3.10/site-packages/my_radar_pkg
+[1.784s] byte-compiling /home/daniil/ros2_ws/install/my_radar_pkg/lib/python3.10/site-packages/my_radar_pkg/ radar_publisher.py to  radar_publisher.cpython-310.pyc
+[1.784s] byte-compiling /home/daniil/ros2_ws/install/my_radar_pkg/lib/python3.10/site-packages/my_radar_pkg/radar_subscriber.py to radar_subscriber.cpython-310.pyc
+[1.784s] byte-compiling /home/daniil/ros2_ws/install/my_radar_pkg/lib/python3.10/site-packages/my_radar_pkg/__init__.py to __init__.cpython-310.pyc
+[1.784s] running install_data
+[1.785s] creating /home/daniil/ros2_ws/install/my_radar_pkg/share/ament_index
+[1.785s] creating /home/daniil/ros2_ws/install/my_radar_pkg/share/ament_index/resource_index
+[1.785s] creating /home/daniil/ros2_ws/install/my_radar_pkg/share/ament_index/resource_index/packages
+[1.785s] copying resource/my_radar_pkg -> /home/daniil/ros2_ws/install/my_radar_pkg/share/ament_index/resource_index/packages
+[1.785s] copying package.xml -> /home/daniil/ros2_ws/install/my_radar_pkg/share/my_radar_pkg
+[1.785s] running install_egg_info
+[1.786s] Copying ../../build/my_radar_pkg/my_radar_pkg.egg-info to /home/daniil/ros2_ws/install/my_radar_pkg/lib/python3.10/site-packages/my_radar_pkg-0.0.0-py3.10.egg-info
+[1.787s] running install_scripts
+[1.804s] Installing radar_publisher script to /home/daniil/ros2_ws/install/my_radar_pkg/lib/my_radar_pkg
+[1.804s] Installing radar_subscriber script to /home/daniil/ros2_ws/install/my_radar_pkg/lib/my_radar_pkg
+[1.804s] writing list of installed files to '/home/daniil/ros2_ws/build/my_radar_pkg/install.log'
+[1.826s] Invoked command in '/home/daniil/ros2_ws/src/my_radar_pkg' returned '0': PYTHONPATH=/home/daniil/ros2_ws/build/my_radar_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/daniil/ros2_ws/install/my_radar_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_radar_pkg build --build-base /home/daniil/ros2_ws/build/my_radar_pkg/build install --record /home/daniil/ros2_ws/build/my_radar_pkg/install.log --single-version-externally-managed install_data
